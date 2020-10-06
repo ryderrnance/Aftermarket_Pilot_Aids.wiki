@@ -40,5 +40,5 @@ For the software, we will be using git for version control, and then we will bot
 
 
 # "Literature Review"
-
+As we are developing a new use for existing technologies, there was not very much "literature" to review. We mostly reviewed the documentation for another open source pilot aid, the Stratux. 
 
