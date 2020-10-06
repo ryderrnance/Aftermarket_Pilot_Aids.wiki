@@ -2,10 +2,39 @@ Welcome to the Aftermarket_Pilot_Aids wiki!
 
 The mission of this project is to create low-cost open source tools for pilots of small planes. By small planes in this case, we mean piston driven aircraft of less than 6 seats. 
 
-Background: while piloting an aircraft, there are many distractions and things to focus on. As air traffic in the US and across the world increases, as well as drone traffic, decreasing the amount of "head down" time (time when the pilot is looking inside the aircraft rather than outside for traffic) is critical. We aim to create some tools that will aid pilots in this goal. 
+Background: While piloting an aircraft, there are many distractions and things to focus on. As air traffic in the US and across the world increases, as well as drone traffic, decreasing the amount of "head down" time (time when the pilot is looking inside the aircraft rather than outside for traffic) is critical. We aim to create some tools that will aid pilots in this goal. 
 
 
-Comprehensive literature review (build on project 1)
-Define MVP and MVP user stories
-Technologies to evaluate and reason for choosing them
-Setup of development environment
+# MVP
+An acceptable MVP for this project would be a functioning altitude/heading alert bug. The MVP will not need to integrate the voice recognition component, however - that will be a later addition.
+
+# MVP User Stories:
+As a private pilot I want a tool that will alert me if I am about to deviate from my ATC assigned heading or altitude
+
+As a steam gauge pilot, I want a tool that will alert me if I deviate from my heading and I need to reset my directional gyro
+
+As a student pilot, I want a tool that will help me develop good habits of keeping my eyes outside the cockpit without deviating from my assigned altitude and heading. 
+
+Flying a long cross country trip, I want a tool that will provide me with the altitude alerting features of a modern autopilot without the expensive install and retrofit. 
+
+# Technologies
+For the physical hardware, we anticipate using Raspberry Pi for the processing power. We will need to evaluate which model is best for us. Ultimately the smallest and lowest power consumption model (the Zero) would be ideal, but we need to ensure that we have enough processing power to complete this. For coding, we will be using Python and C, as we are both reasonable familiar. 
+
+For sensing technologies we intend to use an IMU, a barometer, and a magnetometer. We may also decide to use a GPS. As the Raspberry Pi has an OS onboard that has libraries for communicating over various protocols, we hope to utilize SPI or I2C sensors to ease the communication process. SPI would be preferable because the I2C bus on the RasPi does not support clock pulse stretching which many sensors require. 
+
+## Speech Recognition
+The biggest unknown in the project currently is the speech recognition. While there are many open source speech recognition libraries out there, our specific circumstances will present two challenges that will control how we select a solution:
+1. The system must be able to operate in an environment where there is no internet access
+2. The cockpit is a noisy environment
+However, there are also some factors that may make the speech recognition process easier:
+1. We only require "hot word" identification, and then transcription of numbers. The dictionary for the system does not need to be vast meaning it will not need to look things up or occupy a large volume of storage. 
+2. The noise that exists in the cockpit (mainly wind noise and engine noise) are both predictable and regular. We may find that we can filter out a certain frequency range and provide a clean signal to the system that it can decipher without any noise
+3. We do not need high speed transcription. Unlike speech to text, or a response system like Siri or Alexa, a response time of 10-20 seconds is perfectly reasonable for processing the speech signal. This may allow us to process the speech through multiple libraries and make sure they agree. 
+
+# Development Environment
+For the software, we will be using git for version control, and then we will both be working separately on the code on our own systems. We intend to use either Pycharm or Sublime for code editing. 
+
+
+# "Literature Review"
+
+
