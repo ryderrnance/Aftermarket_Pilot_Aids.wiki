@@ -26,7 +26,9 @@ For sensing technologies we intend to use an IMU, a barometer, and a magnetomete
 The biggest unknown in the project currently is the speech recognition. While there are many open source speech recognition libraries out there, our specific circumstances will present two challenges that will control how we select a solution:
 1. The system must be able to operate in an environment where there is no internet access
 2. The cockpit is a noisy environment
-However, there are also some factors that may make the speech recognition process easier:
+However, there are also some factors that may make the speech recognition process easier:  
+
+
 
 1. We only require "hot word" identification, and then transcription of numbers. The dictionary for the system does not need to be vast meaning it will not need to look things up or occupy a large volume of storage. 
 2. The noise that exists in the cockpit (mainly wind noise and engine noise) are both predictable and regular. We may find that we can filter out a certain frequency range and provide a clean signal to the system that it can decipher without any noise
