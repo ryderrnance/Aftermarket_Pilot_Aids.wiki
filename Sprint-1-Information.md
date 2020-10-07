@@ -36,6 +36,8 @@ However, there are also some factors that may make the speech recognition proces
 * The noise that exists in the cockpit (mainly wind noise and engine noise) are both predictable and regular. We may find that we can filter out a certain frequency range and provide a clean signal to the system that it can decipher without any noise
 * We do not need high speed transcription. Unlike speech to text, or a response system like Siri or Alexa, a response time of 10-20 seconds is perfectly reasonable for processing the speech signal. This may allow us to process the speech through multiple libraries and make sure they agree. 
 
+During our research, there were a few speech recognition systems that we found and intend to look into further:  Steve Hickson's Raspberry Pi Library, Respeaker, CMU Sphinx, and Jasper. Of the three, Jasper is the only one that supports offline transcription, however Respeaker seems to be regarded as one of the more accurate as it utilizes Mozilla’s deep speech engine.
+
 # Development Environment
 For the software, we will be using git for version control, and then we will both be working separately on the code on our own systems. We intend to use either Pycharm or Sublime for code editing. 
 
