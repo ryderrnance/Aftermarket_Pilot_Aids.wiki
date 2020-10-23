@@ -1,0 +1,1 @@
+* Get Working code to interface with sensors. This could be accomplished by reading the data directly over serial from the stratux, or over wifi from another Raspberry Pi. If neither of those is feasible, we can implement our own sensor system on a Pi Zero. 
