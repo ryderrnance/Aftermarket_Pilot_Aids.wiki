@@ -22,3 +22,16 @@ I initially was using the `BeautifulSoup` package in Python to process the data,
  While this worked, it ended up producing results that were invalid as can be seen in the images below. I spent time digging through the stratux documentation trying to determine why the values are coming back as invalid and was unable to determine why. Some people in the slack suggested that I needed to move in order for the GPS track to develop, or in other words the GPS needs to detect a significant velocity and then it will spit out a direction. They were unable however to tell me why the magnetic heading is not working.
 
 At this point we are going to move onto plan C, which is to implement our own sensor system from scratch. I was able to order a replacement for the MPU9250 IMU from Adafruit which should come in relatively soon. 
+
+![](https://cdn-shop.adafruit.com/1200x900/4554-01.jpg)
+
+The specifications for this board are very impressive. It uses an upgraded version of the sensors that are available to the Stratux and boasts the following specs:
+• 3-Axis Gyroscope with Programmable FSR of ±250 dps, ±500 dps, ±1000 dps, and ±2000 dps
+
+• 3-Axis Accelerometer with Programmable FSR of ±2g, ±4g, ±8g, and ±16g
+
+• 3-Axis Compass with a wide range to ±4900 µT
+
+Tasks for sprint 4:
+* Get custom sensor setup working
+* Work on algorithm for alerts
