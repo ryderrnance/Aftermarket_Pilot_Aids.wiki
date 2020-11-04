@@ -1,1 +1,13 @@
-* Get Working code to interface with sensors. This could be accomplished by reading the data directly over serial from the stratux, or over wifi from another Raspberry Pi. If neither of those is feasible, we can implement our own sensor system on a Pi Zero. 
+* Get Working code to interface with sensors. This could be accomplished by reading the data directly over serial from the Stratux, or over wifi from another Raspberry Pi. If neither of those is feasible, we can implement our own sensor system on a Pi Zero. 
+### Note for sprint 3: some code that I worked on is not in the GitHub because it was worked on locally on the Raspberry Pi. I have not yet found a good workflow for editing the files on a computer and transferring them to the Pi because the Pi is running Stratux which takes over the WiFi functionality. With the new methodology of communicating however, it may be possible to push files to the Pi over a network. This is definitely something I should look into and ask for suggestions on from the class. 
+
+Sprint 3 Activities:
+
+First, we attempted to locate the space in the Stratux code where the information is dumped so that we could directly access it. This proved to be too difficult. Additionally, I looked at the CPU usage of the PI while it was operating with the Stratux code and noticed that it was particularly high ~ 65%. This suggests that we may have run into issues tryuing to run code on the same PI. 
+
+As a second attempt, we are trying to read data from the stratux using another Raspberry PI (or in this case a laptop running Python)
+The methodology for this was simple. Initially I attempted to communicate using UDP and the GDL90 protocol that is specified by Stratux, and is standard in the industry. However, this proved to be inefficient and slow. I was never able to get this working properly. The second methodology was to use the built in webserver that is provided to client devices by the stratux. I was made aware of this feature by a contributor to the Stratux Reddit page. The system utilizes a simple WS that takes GET commands and spits back a status method in JSON. 
+
+ While this worked, it ended up producing results that were invalid as can be seen in the images below. I spent time digging thorugh the stratux documentation trying to determine why the values are coming back as invalid and was unable to determine why. Some people in the slack suggested that I needed to move in order for the GPS track to develop, or in other words the GPS needs to dectect a signifigant velocity and then it will spit out a direction. They were unable howver to tell me why the magnetic heating would not have been working. 
+
+At this point we are going to move onto plan C, which is to implement our own sensor system from scractch. I was able to order an replacemnt for the MPU9250 IMU from Adafruit which should come in relatively soon. 
