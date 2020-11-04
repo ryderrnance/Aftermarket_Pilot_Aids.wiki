@@ -26,6 +26,7 @@ At this point we are going to move onto plan C, which is to implement our own se
 ![](https://cdn-shop.adafruit.com/1200x900/4554-01.jpg)
 
 The specifications for this board are very impressive. It uses an upgraded version of the sensors that are available to the Stratux and boasts the following specs:
+
 • 3-Axis Gyroscope with Programmable FSR of ±250 dps, ±500 dps, ±1000 dps, and ±2000 dps
 
 • 3-Axis Accelerometer with Programmable FSR of ±2g, ±4g, ±8g, and ±16g
