@@ -33,6 +33,14 @@ The specifications for this board are very impressive. It uses an upgraded versi
 
 • 3-Axis Compass with a wide range to ±4900 µT
 
+However, this board does not include a barometer, so I will have to look into adding one. A BMP280 would serve this purpose well. 
+
+
+I also ordered an I2S converter board that will allow for audio output. A photo is included below. This is due to the fact that a Pi Zero does not have an integrated audio output. 
+![](https://cdn-shop.adafruit.com/1200x900/3678-00.jpg)
+
+
+
 Tasks for sprint 4:
 * Get custom sensor setup working
 * Work on algorithm for alerts
