@@ -14,4 +14,4 @@ I also ran into a strange issue within python when I was trying to read from the
 
 
 Bugs to work out:
-Changeover to SPI for all functions to get past I2C clock pulse stretching issue. 
+Changeover to SPI for all functions to get past I2C clock pulse stretching issue.  (This was successful) 
